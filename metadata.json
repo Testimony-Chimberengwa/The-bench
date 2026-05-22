@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The Bench",
+  "description": "An anonymous mental health and wellness support app for university students in Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

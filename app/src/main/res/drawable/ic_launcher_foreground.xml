@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gentle sand-colored background circle -->
+    <path
+        android:fillColor="#F0E6D2"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Supportive red heart symbol -->
+    <path
+        android:fillColor="#E55F55"
+        android:pathData="M54,30 C49,24 38,24 35,32 C31,42 54,58 54,58 C54,58 77,42 73,32 C70,24 59,24 54,30 Z" />
+
+    <!-- The Bench: ForestGreen wooden park bench -->
+    <!-- Bench backrest slat 1 -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M36,36h36v3H36z" />
+    <!-- Bench backrest slat 2 -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M36,41h36v3H36z" />
+    <!-- Bench seat slat -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M33,46h42v4H33z" />
+    <!-- Left vertical metal support leg -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M37,34h3v22h-3z" />
+    <!-- Right vertical metal support leg -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M68,34h3v22h-3z" />
+    <!-- Left slanted anchor floor foot -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M42,48h3v8h-3z" />
+    <!-- Right slanted anchor floor foot -->
+    <path
+        android:fillColor="#1B4332"
+        android:pathData="M63,48h3v8h-3z" />
+</vector>
